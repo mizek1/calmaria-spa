@@ -48,6 +48,10 @@
   align-self: end;
 }
 
+.container__primeiro--texto h1 span {
+  color: var(--azul-escuro--fonte);
+}
+
 @media screen and (min-width: 768px) {
   /* Tablet */
 
