@@ -102,6 +102,13 @@
   font-size: 24px;
   background: var(--azul-escuro);
   font-weight: 600;
+  transition: 0.5s;
+  cursor: pointer;
+}
+
+.container__contato .container__contato--form button:hover {
+  background: var(--lilas-escuro);
+  transition: 0.5s;
 }
 
 @media screen and (min-width: 768px) {

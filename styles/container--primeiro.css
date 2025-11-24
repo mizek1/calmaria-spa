@@ -33,6 +33,13 @@
   font-size: 24px;
   font-family: 'Montserrat';
   font-weight: 700;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.container__primeiro--texto-botao:hover {
+  background: var(--lilas-escuro);
+  transition: 0.5s;
 }
 
 .container__primeiro--imagem {

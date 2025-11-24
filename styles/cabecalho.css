@@ -36,6 +36,12 @@
   text-decoration: none;
   font-weight: 400;
   line-height: 150%;
+  transition: 0.5s;
+}
+
+.cabecalho .cabecalho__nav .cabecalho__nav--lista a:hover {
+  font-weight: 600;
+  transition: 0.5s;
 }
 
 @media screen and (min-width: 768px) {
